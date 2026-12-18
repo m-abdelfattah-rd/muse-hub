@@ -24,6 +24,14 @@
 
 ---
 
+## Quick start on Windows
+
+1. Install Docker Desktop (WSL2 engine) and start it.
+2. `git clone https://github.com/m-abdelfattah-rd/muse-hub.git` then `cd muse-hub\deploy`
+3. `copy .env.example .env` and edit `.env`: change `JWT_SECRET` and `ADMIN_PASSWORD`.
+4. `docker compose up -d --build`
+5. Open http://127.0.0.1:8910 and sign in. Details: [docs/guide/quickstart-windows.md](docs/guide/quickstart-windows.md)
+
 ## Why Muse Hub?
 
 | Pain Point | How Muse Hub Solves It |
